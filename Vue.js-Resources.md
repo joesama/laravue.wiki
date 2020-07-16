@@ -26,6 +26,8 @@ const app = new Vue({
 ```
 import VueRouter from 'vue-router';
 
+import find from 'lodash/find';
+
 import routes from './routes'
 
 Vue.use(VueRouter)
