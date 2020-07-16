@@ -76,9 +76,7 @@ Vue.use(VueAxios, Axios)
 
 ## Usage
 ```
-
 axios.get(api).then((response) => {
   console.log(response.data)
 })
- 
 ```
