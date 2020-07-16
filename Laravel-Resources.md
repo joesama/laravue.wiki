@@ -54,3 +54,5 @@ Route::get('user/{id?}', 'UserController');
 ```
 php artisan make:controller RegisterController --invokable
 ```
+
+# Model
