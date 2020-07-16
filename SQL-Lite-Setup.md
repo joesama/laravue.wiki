@@ -1,15 +1,13 @@
-# Step 1
+# Download SQL Lite
 
-Go to SQLite download page, and download precompiled binaries from Windows section.
+Go to SQLite download page https://www.sqlite.org/download.html
 
-# Step 2 
+Download the sqlite-tools-{according to your OS}.zip
 
-Download sqlite-shell-win32-*.zip and sqlite-dll-win32-*.zip zipped files.
+# Setup & Run SQLite
 
-# Step 3 
+Extract all file in the zip file to a folder (example: SQLite)
 
-Create a folder C:\sqlite and unzip above two zipped files in this folder, which will give you sqlite3.def, sqlite3.dll and sqlite3.exe files.
+Inside the SQLlite folder will contain 3 files sqldiff, sqlite3, sqlite3_analyzer
 
-# Step 4 
-
-Add C:\sqlite in your PATH environment variable and finally go to the command prompt and issue sqlite3 command, which should display the following result.
+For Windows, SQLite folder need to register in your PATH Environment Variable.
