@@ -76,15 +76,9 @@ Vue.use(VueAxios, Axios)
 
 ## Usage
 ```
-Vue.axios.get(api).then((response) => {
+
+axios.get(api).then((response) => {
   console.log(response.data)
 })
  
-this.axios.get(api).then((response) => {
-  console.log(response.data)
-})
- 
-this.$http.get(api).then((response) => {
-  console.log(response.data)
-})
 ```
