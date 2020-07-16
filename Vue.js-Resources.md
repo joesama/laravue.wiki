@@ -21,6 +21,8 @@ const app = new Vue({
 
 [User Listing Component](https://github.com/joesama/laravue/blob/laravue/resources/js/pages/User.vue)
 
+[Forgot Password](https://github.com/joesama/laravue/blob/laravue/resources/js/pages/Forgot.vue)
+
 # Vue Router
 
 ```
