@@ -53,7 +53,7 @@ const app = new Vue({
                 return route.path === vm.$route.path
               });
 
-            return matchingView.component === 'undefine' ? Register : matchingView.component
+            return matchingView.component === null ? Register : matchingView.component
         }
     },
     render (h) {
