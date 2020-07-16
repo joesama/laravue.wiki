@@ -39,9 +39,25 @@ const router = new VueRouter({
 });
 
 const app = new Vue({
-  router,
-  render: (h) => h(Register),
-  }).$mount('#app')
+    router,
+    data: function () {
+        return {
+            path: 'register'
+        }
+    },
+    computed: {
+        componentCurrent () {
+            let vm = this
+            const matchingView = find(routes, function(route) {
+                return route.path === '/' + vm.path;
+              });
+            return matchingView.component;
+        }
+    },
+    render (h) {
+        return h(this.componentCurrent)
+    }
+}).$mount('#app')
 ```
 [routes](https://github.com/joesama/laravue/blob/laravue/resources/js/routes.js)
 
