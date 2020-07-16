@@ -80,3 +80,5 @@ axios.get(api).then((response) => {
   console.log(response.data)
 })
 ```
+
+[API routing](https://github.com/joesama/laravue/blob/laravue/routes/api.php)
