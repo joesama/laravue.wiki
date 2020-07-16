@@ -43,17 +43,17 @@ const router = new VueRouter({
 const app = new Vue({
     router,
     data: function () {
-        return {
-            path: 'register'
-        }
+        return {}
     },
     computed: {
         componentCurrent () {
             let vm = this
+            
             const matchingView = find(routes, function(route) {
-                return route.path === '/' + vm.path;
+                return route.path === vm.$route.path
               });
-            return matchingView.component;
+
+            return matchingView.component === 'undefine' ? Register : matchingView.component
         }
     },
     render (h) {
